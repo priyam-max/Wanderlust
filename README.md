@@ -244,10 +244,9 @@ Through this project, I gained practical experience in:
 
 ## 👩‍💻 Author
 
-**Priya M**
-
-Electronics & Communication Engineering 
-Bangalore Institute of Technology
+- **Priya Choudhary**
+- B.Tech, Electronics & Communication Engineering
+- Bangalore Institute of Technology
 
 ---
 
